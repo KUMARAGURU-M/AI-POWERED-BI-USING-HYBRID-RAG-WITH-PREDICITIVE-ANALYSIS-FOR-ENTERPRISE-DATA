@@ -1,0 +1,47 @@
+🔹 FEATURE 1 — SQL-ONLY BUSINESS INSIGHTS
+
+(Structured Data Retrieval)
+Show total sales for each product.
+What is the average unit price of each product?
+
+🔹 FEATURE 2 — VECTOR-ONLY INSIGHTS
+
+(Unstructured Data / Semantic Search)
+Summarize the business performance from reports.
+What do the reports say about marketing and operations?
+
+🔹 FEATURE 3 — HYBRID RAG (SQL + VECTOR)
+
+(Most Important Core Feature)
+
+Why was our performance strong in Quarter 1?
+Explain the relationship between sales numbers and business strategy.
+
+🔹 FEATURE 4 — ML DEMAND FORECASTING
+
+(Predictive Model – Linear Regression)
+
+Predict demand for Webcam Pro next quarter.
+What is the expected demand for Headphones next month?
+
+🔹 FEATURE 5 — WHAT-IF SCENARIO ENGINE
+
+(Prescriptive Analytics)
+
+What if we increase the price of Webcam Pro by 10%?
+What if we reduce the price of Mouse by 15%?
+
+🔹 FEATURE 6 — INVENTORY RECOMMENDATION SYSTEM
+
+(Actionable Decision Support)
+
+Do we need to reorder Webcam Pro?
+What inventory action should we take for Printer?
+
+
+🔹 FEATURE 7 — ANOMALY DETECTION (ML MODEL #2)
+
+(Isolation Forest – Unsupervised ML)
+
+Are there any abnormal sales patterns recently?
+Did Webcam Pro experience any unusual sales spikes?

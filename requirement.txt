@@ -1,0 +1,9 @@
+streamlit
+pandas
+matplotlib
+sqlite3
+google-generativeai
+python-dotenv
+sentence-transformers
+faiss-cpu
+numpy
